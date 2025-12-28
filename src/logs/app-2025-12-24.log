@@ -1,0 +1,33 @@
+[25.12.25 00:25:38] INFO: Server running on port 3000
+[25.12.25 00:26:39] INFO: User connected: Rachel Cohen
+[25.12.25 00:36:25] INFO: User created successfully: 2121212
+[25.12.25 00:39:14] ERROR: Login fail: Invalid password
+[25.12.25 00:39:14] ERROR: [401] Invalid password
+[25.12.25 00:44:05] ERROR: Missing token
+[25.12.25 00:44:05] ERROR: [401] Missing token
+[25.12.25 00:52:32] INFO: User authenticated: [object Object]
+[25.12.25 00:52:32] ERROR: [401] Authentication required before authorization
+[25.12.25 00:52:39] INFO: User authenticated: [object Object]
+[25.12.25 00:52:39] ERROR: [401] Authentication required before authorization
+[25.12.25 00:52:53] INFO: User authenticated: [object Object]
+[25.12.25 00:52:53] ERROR: [401] Authentication required before authorization
+[25.12.25 00:55:44] INFO: User authenticated: [object Object]
+[25.12.25 01:02:08] ERROR: Invalid or expired token
+[25.12.25 01:02:08] ERROR: [401] Invalid or expired token
+[25.12.25 01:02:33] ERROR: Invalid or expired token
+[25.12.25 01:02:33] ERROR: [401] Invalid or expired token
+[25.12.25 01:02:45] ERROR: Invalid or expired token
+[25.12.25 01:02:45] ERROR: [401] Invalid or expired token
+[25.12.25 01:03:07] ERROR: Invalid or expired token
+[25.12.25 01:03:07] ERROR: [401] Invalid or expired token
+[25.12.25 01:03:20] ERROR: Invalid or expired token
+[25.12.25 01:03:20] ERROR: [401] Invalid or expired token
+[25.12.25 01:15:44] ERROR: Invalid or expired token
+[25.12.25 01:15:44] ERROR: [401] Invalid or expired token
+[25.12.25 01:16:16] INFO: User authenticated: [object Object]
+[25.12.25 01:16:16] ERROR: [401] Authentication required before authorization
+[25.12.25 01:16:19] INFO: User authenticated: [object Object]
+[25.12.25 01:16:19] ERROR: [401] Authentication required before authorization
+[25.12.25 01:18:08] INFO: User connected: Rachel Cohen
+[25.12.25 01:18:24] INFO: User authenticated: [object Object]
+[25.12.25 01:18:24] ERROR: [401] Authentication required before authorization
